@@ -1,3 +1,9 @@
+# ai
+/.opencode/
+opencode.json
+opencode.jsonc
+/PORTING.MD
+
 # eclipse
 bin
 *.launch
@@ -18,5 +24,6 @@ build
 .gradle
 
 # other
+tmp
 eclipse
 run

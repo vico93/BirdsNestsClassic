@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "birdsnests",
+  "version": "${version}",
+  "name": "Bird's Nests Classic",
+  "description": "Find bird's nests in leaves and open them for random rewards.",
+  "authors": ["Cleverpanda714"],
+  "license": "LGPL-3.0-only",
+  "environment": "*",
+  "entrypoints": {
+    "init": ["panda.birdsnests.BirdsNests"],
+    "client-init": ["panda.birdsnests.client.BirdsNestsClient"]
+  },
+  "mixins": ["birdsnests.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "1.12.2",
+    "java": ">=8",
+    "osl-core": ">=0.13.0",
+    "osl-entrypoints": ">=0.6.1",
+    "osl-items": ">=0.3.3",
+    "osl-registries": ">=0.4.1",
+    "osl-resource-loader": ">=0.12.0"
+  }
+}
